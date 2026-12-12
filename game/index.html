@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberdeep Delve — a roguelike deckbuilder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">🔥 EMBERDEEP DELVE</div>
+    <div class="stats">
+      <span id="stat-hp" class="stat" title="Health">❤ <b id="hp-num">70/70</b></span>
+      <span id="stat-gold" class="stat" title="Gold">◉ <b id="gold-num">0</b></span>
+      <span id="stat-deck" class="stat" title="Deck — click to view">🂠 <b id="deck-num">10</b> cards</span>
+      <span id="stat-floor" class="stat" title="Depth">⛏ <b id="floor-num">Floor 1</b></span>
+      <span id="stat-relics" class="stat" title="Relics"></span>
+    </div>
+  </header>
+  <main id="screen"></main>
+  <footer id="helpbar">
+    <span>Click a card to play it · Click an enemy to target it · <b>1–9</b> play cards · <b>E</b> end turn · <b>M</b> map · <b>D</b> deck</span>
+  </footer>
+</div>
+<div id="overlay"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
